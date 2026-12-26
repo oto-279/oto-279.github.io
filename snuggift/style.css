@@ -1,0 +1,12 @@
+:root { --bg: #fff8f3; --text: #4a363d; --sub: #7d656d; --line: #f3d9dd; --accent: #b83258; }
+@media (prefers-color-scheme: dark) { :root { --bg: #2a1d22; --text: #f6ebe9; --sub: #c4aeb3; --line: #4d383f; --accent: #ff9fb8; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; }
+h2 { font-size: 1.1rem; margin: 2em 0 .4em; padding-bottom: .2em; border-bottom: 1px solid var(--line); }
+p, li { margin: .4em 0; }
+.sub { color: var(--sub); font-size: .9rem; }
+a { color: var(--accent); }
+nav { margin-top: 3em; font-size: .9rem; }
+h3 { font-size: 1rem; margin: 1.4em 0 .2em; }
